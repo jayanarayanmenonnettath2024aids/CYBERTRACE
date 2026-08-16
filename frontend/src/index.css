@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-900 text-slate-100 antialiased;
+  }
+}
+
+/* React Flow custom styles for dark mode */
+.react-flow {
+  @apply bg-slate-900;
+}
+.react-flow__node {
+  @apply border-slate-700 bg-slate-800 text-slate-200 shadow-lg rounded-md;
+}
+.react-flow__handle {
+  @apply bg-slate-400;
+}
+.react-flow__edge-path {
+  @apply stroke-slate-500;
+}
